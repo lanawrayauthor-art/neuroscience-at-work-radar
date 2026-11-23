@@ -1,44 +1,44 @@
-# Weekly source radar — digest (2026-11-16)
+# Weekly source radar — digest (2026-11-23)
 
-Found **41** new candidate(s). Best-scored first. Tiers marked `A?/B?/C?` are **guesses to confirm** — you or Claude set the real A/B/C tier and run the neuromyth check before anything enters the master base.
+Found **72** new candidate(s). Best-scored first. Tiers marked `A?/B?/C?` are **guesses to confirm** — you or Claude set the real A/B/C tier and run the neuromyth check before anything enters the master base.
 
 ## Top candidates
 
-1. **SMART RETAILING IN INTERNET COMMERCE: AN AI-ENABLED CUSTOMER-CENTRIC SERVICE FRAMEWORK** — EPH - International Journal of Business & Management Science (2026)
-   guess A? · score 9 · OA · article [link](https://doi.org/10.69980/jns7m743)
+1. **The Impact of Stress, Work Overload, and Sleep Deprivation on Employees’ Well-Being among Service Sector Employees in Selangor, Malaysia** — British Journal of Business Sciences (2026)
+   guess A? · score 11 · OA · article [link](https://doi.org/10.65687/bjbs.v2i2.1)
 
-2. **Testing the scar and expansion effects of burnout and work engagement on personality traits: A one-year cross-lagged panel study of Japanese employees** — Personality and Individual Differences (2027)
-   guess B? · score 8 · journal-article [link](https://doi.org/10.1016/j.paid.2026.114160)
+2. **Cognitive function and return to work: protocol for a longitudinal study investigating cognitive endurance in patients with stress-related disorders in primary health care in Sweden.** — BMJ Open (2026)
+   guess A? · score 11 · OA · research-article; journal article [link](https://doi.org/10.1136/bmjopen-2026-125346)
 
-3. **Digital Leadership and Employees' Innovative Work Behavior in Creative Design Enterprises: Evidence from Chongqing, China** — WSEAS TRANSACTIONS ON BUSINESS AND ECONOMICS (2026)
-   guess B? · score 8 · OA · article [link](https://doi.org/10.37394/23207.2026.23.164)
+3. **Biophilic Design Dimensions and Occupant Wellbeing in Built Environments: A Systematic Review and Triaxial Framework for Evidence-Based Architectural Practice** — Civil Engineering and Architecture (2026)
+   guess A? · score 10 · OA · review [link](https://doi.org/10.13189/cea.2026.140614)
 
-4. **Designing human and generative AI collaboration: Trade-offs in productivity, satisfaction, and creative diversity.** — PNAS Nexus (2026)
-   guess B? · score 8 · OA · research-article; journal article [link](https://doi.org/10.1093/pnasnexus/pgag353)
+4. **Sleep and Regenerative Medicine: A Bidirectional Umbrella Review of Systematic Reviews and Meta-Analyses, with a Proposed Chrono-Regenerative Readiness Framework** — Journal Of Stem Cell Research (2027)
+   guess A? · score 9 · OA · review [link](https://doi.org/10.52793/jscr.2027.8(1)-107)
 
-5. **What knowledge, skills, and attributes are sought by employers hiring occupational therapists to work in mental health services?** — Aust Occup Ther J (2026)
-   guess B? · score 7 · OA · research-article; journal article [link](https://doi.org/10.1111/1440-1630.70137)
+5. **Comparison of efficacy and safety of different treatment modalities for hemorrhoids: A network meta-analysis** — World Journal of Gastroenterology (2027)
+   guess A? · score 9 · OA · article [link](https://doi.org/10.3748/wjg.125931)
 
-6. **Finding the right balance: a framework analysis of staff and service user experiences of moving to remote drug and alcohol support during the COVID-19 pandemic** — BMC Health Services Research (2026)
-   guess B? · score 7 · OA · article [link](https://doi.org/10.1186/s12913-026-15844-w)
+6. **Digital Transformation Strategies for Sustainable Organizational and Workforce Development** — International Academic Journal of Social Sciences (2026)
+   guess A? · score 9 · OA · article [link](https://doi.org/10.71086/iajss/v13i4/iajss1326)
 
-7. **Transformasi Digital Kinerja Guru: Peran Employee Engagement, Keadilan Organisasi dan Perilaku Kerja di SMPIT Tahfizh Al Fatih Pekanbaru** — Jurnal Ekonomi Manajemen Sistem Informasi (2026)
-   guess B? · score 7 · OA · article [link](https://doi.org/10.38035/jemsi.v8i2.10134)
+7. **Ultra-short scales in employee assessment: balancing efficiency and accuracy** — Journal of Applied Science Information and Computing (2026)
+   guess A? · score 9 · OA · article [link](https://doi.org/10.59568/jasic-2025-6-2-13)
 
-8. **Managing Technostress in Hybrid and AI-Mediated Work: An HR Perspective** — IGI Global eBooks (2026)
-   guess B? · score 7 · book-chapter [link](https://doi.org/10.4018/979-8-3373-7739-1.ch008)
+8. **Workplace Technostress and Cognitive Fatigue Across Generations: A Replication and Cross-Cultural Extension Using Psychometric Validation of the Digital Burnout Scale** — North American journal of psychology (2026)
+   guess A? · score 9 · OA · article [link](https://doi.org/10.65696/001c.175187)
 
-9. **Antecedents and Outcomes of Workplace Loneliness in Finnish Nurses: A Cross-Sectional Survey Study.** — J Adv Nurs (2026)
-   guess B? · score 7 · OA · research-article; journal article [link](https://doi.org/10.1111/jan.70646)
+9. **FACILITATING WORK ENGAGEMENT THROUGH PERCEIVED ORGANISATIONAL SUPPORT: THE MEDIATING ROLE OF SERVANT LEADERSHIP IN HOTELS** — GeoJournal of Tourism and Geosites (2026)
+   guess B? · score 8 · OA · article [link](https://doi.org/10.30892/gtg.68454-1935)
 
-10. **I dislike myself when family role misaligns with work. Family-work conflict, gender ideology, self-acceptance of service sector employees in Malaysia** — International Journal of Management Practice (2028)
-   guess B? · score 6 · journal-article [link](https://doi.org/10.1504/ijmp.2028.10082341)
+10. **Visible Peers, Invisible Stress: The Interplay of Digital Visibility, Social Comparisons, and Technostressors in Coopetitive Work Environments** — AIS Electronic Library (AISeL) (2026)
+   guess B? · score 8 · OA · article [link](https://openalex.org/W7222988168)
 
-11. **Three-year participation patterns and metabolic syndrome-related indicators in a nudge- and gamification-based workplace health promotion program in Japan** — Preventive Medicine (2027)
-   guess B? · score 6 · journal-article [link](https://doi.org/10.1016/j.ypmed.2026.108697)
+11. **Workplace ergonomics, self-reported musculoskeletal symptoms and sedentary behaviour among desk-based office employees in Islamabad, Pakistan: a cross-sectional survey of employees and human resources officers with an embedded qualitative component** — Scientific Reports (2026)
+   guess B? · score 8 · OA · article [link](https://doi.org/10.1038/s41598-026-80088-x)
 
-12. **Staff Experiences Delivering Hospital Outreach Post-Suicidal Engagement (HOPE) in a Regional Context: A Qualitative Study.** — Int J Ment Health Nurs (2026)
-   guess B? · score 6 · OA · research-article; journal article [link](https://doi.org/10.1111/inm.70401)
+12. **Ground Truth-Oriented Fake News Detection Using Sentiment-Aware Hybrid Ensemble Learning and Bi-Directional LSTM Networks** — International Journal of Wireless and Ad Hoc Communication (2027)
+   guess B? · score 7 · OA · article [link](https://doi.org/10.54216/ijwac.110102)
 
 ---
 Full list with all columns: `candidates/inbox.csv`  ·  one file per week: `candidates/candidates_YYYY-Www.csv`
